@@ -4,6 +4,30 @@
   "files": [
     {
       "brand": "Samsung",
+      "deviceName": "Samsung SM-X848U Stock Firmware ROM (Flash File)",
+      "deviceUrl": "https://firmwarefile.com/samsung-sm-x848u/",
+      "googleDriveUrl": "https://drive.google.com/file/d/1I-klHCrsViwzqmOMTnHDWo29JPa3aQF9/view?usp=drive_link",
+      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1I-klHCrsViwzqmOMTnHDWo29JPa3aQF9&export=download&confirm=t",
+      "linkSource": "googledrive",
+      "fileSize": "13.51 GB",
+      "date": "2026-12-04",
+      "firmwareVersion": "",
+      "description": "Download the official Samsung SM-X848U Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
+    },
+    {
+      "brand": "Samsung",
+      "deviceName": "Samsung SM-A2760 Stock Firmware ROM (Flash File)",
+      "deviceUrl": "https://firmwarefile.com/samsung-sm-a2760/",
+      "googleDriveUrl": "https://drive.google.com/file/d/1FpWlcGfSBmuT9BDnDmSBTGyA2j9lBs5-/view?usp=drive_link",
+      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1FpWlcGfSBmuT9BDnDmSBTGyA2j9lBs5-&export=download&confirm=t",
+      "linkSource": "googledrive",
+      "fileSize": "8.23 GB",
+      "date": "2026-12-04",
+      "firmwareVersion": "",
+      "description": "Download the official Samsung SM-A2760 Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
+    },
+    {
+      "brand": "Samsung",
       "deviceName": "Samsung SM-L505F Stock Firmware ROM (Flash File)",
       "deviceUrl": "https://firmwarefile.com/samsung-sm-l505f/",
       "googleDriveUrl": "https://drive.google.com/file/d/1RQqGQTzSesAsHZqAP35l9QrtyU7aEIn4/view?usp=sharing",
@@ -541,30 +565,6 @@
       "date": "2026-08-19",
       "firmwareVersion": "",
       "description": "Download the official Samsung SM-R920 Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
-    },
-    {
-      "brand": "Samsung",
-      "deviceName": "Samsung SM-F9760 Stock Firmware ROM (Flash File)",
-      "deviceUrl": "https://firmwarefile.com/samsung-sm-f9760/",
-      "googleDriveUrl": "https://drive.google.com/file/d/18keiUi3EpXThsCNBmRGPVJ6RNYrV5kRJ/view?usp=drive_link",
-      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=18keiUi3EpXThsCNBmRGPVJ6RNYrV5kRJ&export=download&confirm=t",
-      "linkSource": "googledrive",
-      "fileSize": "18.6 GB",
-      "date": "2026-08-19",
-      "firmwareVersion": "",
-      "description": "Download the official Samsung SM-F9760 Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
-    },
-    {
-      "brand": "Samsung",
-      "deviceName": "Samsung SM-F976W Stock Firmware ROM (Flash File)",
-      "deviceUrl": "https://firmwarefile.com/samsung-sm-f976w/",
-      "googleDriveUrl": "https://drive.google.com/file/d/170gLGj9VtlKpGA5wfHsBaJXts-T_OZnN/view?usp=drive_link",
-      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=170gLGj9VtlKpGA5wfHsBaJXts-T_OZnN&export=download&confirm=t",
-      "linkSource": "googledrive",
-      "fileSize": "17.12 GB",
-      "date": "2026-08-19",
-      "firmwareVersion": "",
-      "description": "Download the official Samsung SM-F976W Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
     }
   ]
 }
