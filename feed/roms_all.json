@@ -5057,6 +5057,18 @@
     "files": [
       {
         "brand": "Tecno",
+        "deviceName": "Tecno Spark Go 2 KO2S Stock ROM Firmware (Flash File)",
+        "deviceUrl": "https://naijarom.com/tecno-spark-go-2-ko2s/",
+        "googleDriveUrl": "https://drive.google.com/file/d/1Je4uorpejP-okIoTNWpFQkoZoJrsyIru/view?usp=sharing",
+        "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1Je4uorpejP-okIoTNWpFQkoZoJrsyIru&export=download&confirm=t",
+        "linkSource": "googledrive",
+        "fileSize": "5.63 GB",
+        "date": "2026-12-07",
+        "firmwareVersion": "16.3.0.165SP02",
+        "description": "Download Tecno Spark Go 2 KO2S Stock ROM Firmware (Flash File) without any password for Free. We also provide Stock ROM for other Tecno devices."
+      },
+      {
+        "brand": "Tecno",
         "deviceName": "Tecno Pop 20C KO2 Stock ROM Firmware (Flash File)",
         "deviceUrl": "https://naijarom.com/tecno-pop-20c-ko2/",
         "googleDriveUrl": "https://drive.google.com/file/d/1EqwTeuShFDl5SrA7gvlrJr3W6hqb7s--/view?usp=sharing",
@@ -5582,18 +5594,6 @@
         "date": "2025-08-11",
         "firmwareVersion": "15.1.1.107SP10",
         "description": "Download the Tecno Spark 40 Pro KM6 Stock ROM Firmware (Flash File) for free without any password. We also provide Stock ROM for other Tecno devices."
-      },
-      {
-        "brand": "Tecno",
-        "deviceName": "Tecno Spark 40C KM4K Stock ROM Firmware (Flash File)",
-        "deviceUrl": "https://naijarom.com/tecno-spark-40c-km4k/",
-        "googleDriveUrl": "https://drive.google.com/file/d/1MZTfxmuIOtLSf0eMJk0ysYv52n6doThQ/view?usp=sharing",
-        "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1MZTfxmuIOtLSf0eMJk0ysYv52n6doThQ&export=download&confirm=t",
-        "linkSource": "googledrive",
-        "fileSize": "5.39 GB",
-        "date": "2025-08-11",
-        "firmwareVersion": "15.1.1.106SP30",
-        "description": "Download the Tecno Spark 40C KM4K Stock ROM Firmware (Flash File) for free without any password. We also provide Stock ROM for other Tecno devices."
       }
     ]
   },
