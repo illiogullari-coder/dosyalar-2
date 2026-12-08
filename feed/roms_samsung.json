@@ -4,6 +4,18 @@
   "files": [
     {
       "brand": "Samsung",
+      "deviceName": "Samsung SM-A5760 Stock Firmware ROM (Flash File)",
+      "deviceUrl": "https://firmwarefile.com/samsung-sm-a5760/",
+      "googleDriveUrl": "https://drive.google.com/file/d/1ZzqToOM2c3CT0Z7dE-6cc-REzCkxw4yZ/view?usp=sharing",
+      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1ZzqToOM2c3CT0Z7dE-6cc-REzCkxw4yZ&export=download&confirm=t",
+      "linkSource": "googledrive",
+      "fileSize": "10.66 GB",
+      "date": "2026-12-07",
+      "firmwareVersion": "",
+      "description": "Download the official Samsung SM-A5760 Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
+    },
+    {
+      "brand": "Samsung",
       "deviceName": "Samsung SM-X848U Stock Firmware ROM (Flash File)",
       "deviceUrl": "https://firmwarefile.com/samsung-sm-x848u/",
       "googleDriveUrl": "https://drive.google.com/file/d/1I-klHCrsViwzqmOMTnHDWo29JPa3aQF9/view?usp=drive_link",
@@ -553,18 +565,6 @@
       "date": "2026-08-19",
       "firmwareVersion": "",
       "description": "Download the official Samsung SM-R925U Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
-    },
-    {
-      "brand": "Samsung",
-      "deviceName": "Samsung SM-R920 Stock Firmware ROM (Flash File)",
-      "deviceUrl": "https://firmwarefile.com/samsung-sm-r920/",
-      "googleDriveUrl": "https://drive.google.com/file/d/1fQqucD7Mg7Zsg4IF04Jf8E-ZByVJMaAf/view?usp=drive_link",
-      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1fQqucD7Mg7Zsg4IF04Jf8E-ZByVJMaAf&export=download&confirm=t",
-      "linkSource": "googledrive",
-      "fileSize": "3.47 GB",
-      "date": "2026-08-19",
-      "firmwareVersion": "",
-      "description": "Download the official Samsung SM-R920 Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
     }
   ]
 }

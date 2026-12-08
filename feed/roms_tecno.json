@@ -4,6 +4,42 @@
   "files": [
     {
       "brand": "Tecno",
+      "deviceName": "Tecno Megapad 2 T1103B Stock ROM Firmware (Flash File)",
+      "deviceUrl": "https://naijarom.com/tecno-megapad-2-t1103b/",
+      "googleDriveUrl": "https://drive.google.com/file/d/1eFXtxtcOrm60ui5ndUIHDZEJh1tY8eYQ/view?usp=sharing",
+      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1eFXtxtcOrm60ui5ndUIHDZEJh1tY8eYQ&export=download&confirm=t",
+      "linkSource": "googledrive",
+      "fileSize": "6.71 GB",
+      "date": "2026-12-08",
+      "firmwareVersion": "16.3.0.165SP01",
+      "description": "Download Tecno Megapad 2 T1103B Stock ROM Firmware (Flash File) without any password for Free. We also provide Stock ROM for other Tecno devices."
+    },
+    {
+      "brand": "Tecno",
+      "deviceName": "Tecno Camon Air CN6C Stock ROM Firmware (Flash File)",
+      "deviceUrl": "https://naijarom.com/tecno-camon-air-cn6c/",
+      "googleDriveUrl": "https://drive.google.com/file/d/1EdQiqvKPMrsO5A1jb0bOAm0cWE7eVy7o/view?usp=sharing",
+      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1EdQiqvKPMrsO5A1jb0bOAm0cWE7eVy7o&export=download&confirm=t",
+      "linkSource": "googledrive",
+      "fileSize": "10.61 GB",
+      "date": "2026-12-08",
+      "firmwareVersion": "16.3.0.155SP15",
+      "description": "Download Tecno Camon Air CN6C Stock ROM Firmware (Flash File) without any password for Free. We also provide Stock ROM for other Tecno devices."
+    },
+    {
+      "brand": "Tecno",
+      "deviceName": "Tecno Camon Slim 5G CN6 Stock ROM Firmware (Flash File)",
+      "deviceUrl": "https://naijarom.com/tecno-camon-slim-5g-cn6/",
+      "googleDriveUrl": "https://drive.google.com/file/d/1mIMRCyrK6p2sNb29jG7iLhSvBrf8IzAo/view?usp=sharing",
+      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1mIMRCyrK6p2sNb29jG7iLhSvBrf8IzAo&export=download&confirm=t",
+      "linkSource": "googledrive",
+      "fileSize": "10.81 GB",
+      "date": "2026-12-08",
+      "firmwareVersion": "16.3.0.155SP01",
+      "description": "Download Tecno Camon Slim 5G CN6 Stock ROM Firmware (Flash File) without any password for Free. We also provide Stock ROM for other Tecno devices."
+    },
+    {
+      "brand": "Tecno",
       "deviceName": "Tecno Spark Go 2 KO2S Stock ROM Firmware (Flash File)",
       "deviceUrl": "https://naijarom.com/tecno-spark-go-2-ko2s/",
       "googleDriveUrl": "https://drive.google.com/file/d/1Je4uorpejP-okIoTNWpFQkoZoJrsyIru/view?usp=sharing",
@@ -505,42 +541,6 @@
       "date": "2025-08-14",
       "firmwareVersion": "15.1.0.123",
       "description": "Download Tecno Pova 7 Neo LJ6 Stock ROM Firmware (Flash File) without any password for Free. We also provide Stock ROM for other Tecno devices."
-    },
-    {
-      "brand": "Tecno",
-      "deviceName": "Tecno Pova 7 Pro 5G LJ8 Stock ROM Firmware (Flash File)",
-      "deviceUrl": "https://naijarom.com/tecno-pova-7-pro-5g-lj8/",
-      "googleDriveUrl": "https://drive.google.com/file/d/1eB5vUcokuO8EeCiTl0Hsg57eH0X7cCN_/view?usp=sharing",
-      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1eB5vUcokuO8EeCiTl0Hsg57eH0X7cCN_&export=download&confirm=t",
-      "linkSource": "googledrive",
-      "fileSize": "7.39 GB",
-      "date": "2025-08-11",
-      "firmwareVersion": "15.1.0.139",
-      "description": "Download the Tecno Pova 7 Pro 5G LJ8 Stock ROM Firmware (Flash File) for free without any password. We also provide Stock ROM for other Tecno devices."
-    },
-    {
-      "brand": "Tecno",
-      "deviceName": "Tecno Pova Curve 5G LJ8K Stock ROM Firmware (Flash File)",
-      "deviceUrl": "https://naijarom.com/tecno-pova-curve-5g-lj8k/",
-      "googleDriveUrl": "https://drive.google.com/file/d/1n8lRj_OrYQkL2NkmxBG2Ju7zfRLQqYg-/view?usp=sharing",
-      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1n8lRj_OrYQkL2NkmxBG2Ju7zfRLQqYg-&export=download&confirm=t",
-      "linkSource": "googledrive",
-      "fileSize": "6.53 GB",
-      "date": "2025-08-11",
-      "firmwareVersion": "15.1.0.103SP06",
-      "description": "Download the Tecno Pova Curve 5G LJ8K Stock ROM Firmware (Flash File) for free without any password. We also provide Stock ROM for other Tecno devices."
-    },
-    {
-      "brand": "Tecno",
-      "deviceName": "Tecno Spark 40 Pro KM6 Stock ROM Firmware (Flash File)",
-      "deviceUrl": "https://naijarom.com/tecno-spark-40-pro-km6/",
-      "googleDriveUrl": "https://drive.google.com/file/d/1d85D-XZsMPYKfP2FR8-4m7ZFUf4mGx46/view?usp=sharing",
-      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1d85D-XZsMPYKfP2FR8-4m7ZFUf4mGx46&export=download&confirm=t",
-      "linkSource": "googledrive",
-      "fileSize": "8.14 GB",
-      "date": "2025-08-11",
-      "firmwareVersion": "15.1.1.107SP10",
-      "description": "Download the Tecno Spark 40 Pro KM6 Stock ROM Firmware (Flash File) for free without any password. We also provide Stock ROM for other Tecno devices."
     }
   ]
 }
