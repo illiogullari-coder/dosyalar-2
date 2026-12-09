@@ -4,6 +4,18 @@
   "files": [
     {
       "brand": "OnePlus",
+      "deviceName": "OnePlus 12 CPH2581 Stock Firmware ROM (Flash File)",
+      "deviceUrl": "https://firmwarefile.com/oneplus-12-cph2581/",
+      "googleDriveUrl": "https://drive.google.com/file/d/148s3P0or-NI1sTx3YuUQ-LiBV1Kojyuv/view?usp=sharing",
+      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=148s3P0or-NI1sTx3YuUQ-LiBV1Kojyuv&export=download&confirm=t",
+      "linkSource": "googledrive",
+      "fileSize": "8.02 GB",
+      "date": "2026-12-09",
+      "firmwareVersion": "16.0.0.201EX01",
+      "description": "Download the official OnePlus 12 CPH2581 Stock Firmware ROM (Flash File) for your OnePlus Mobile. We also provide all other OnePlus Stock Firmware for free."
+    },
+    {
+      "brand": "OnePlus",
       "deviceName": "OnePlus 8 IN2013 Stock Firmware ROM (Flash File)",
       "deviceUrl": "https://firmwarefile.com/oneplus-8-in2013/",
       "googleDriveUrl": "https://drive.google.com/file/d/1UO_p2_AZ1yPuc7bi4z88TGHw2dA0YvqT/view?usp=sharing",
@@ -553,18 +565,6 @@
       "date": "2025-07-29",
       "firmwareVersion": "14.1.0.605EX01",
       "description": "Download the official OnePlus Nord 4 CPH2663 Stock Firmware ROM (Flash File) for your OnePlus Mobile. We also provide all other OnePlus Stock Firmware for free."
-    },
-    {
-      "brand": "OnePlus",
-      "deviceName": "OnePlus 9 Pro LE2123 Stock Firmware ROM (Flash File)",
-      "deviceUrl": "https://firmwarefile.com/oneplus-9-pro-le2123/",
-      "googleDriveUrl": "https://drive.google.com/file/d/1ypsmoCoo8cJvoakpF3Sncn7Oi3BUx1UZ/view?usp=sharing",
-      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1ypsmoCoo8cJvoakpF3Sncn7Oi3BUx1UZ&export=download&confirm=t",
-      "linkSource": "googledrive",
-      "fileSize": "4.87 GB",
-      "date": "2025-07-16",
-      "firmwareVersion": "",
-      "description": "Download the official OnePlus 9 Pro LE2123 Stock Firmware ROM (Flash File) for your OnePlus Mobile. We also provide all other OnePlus Stock Firmware for free."
     }
   ]
 }

@@ -4,6 +4,30 @@
   "files": [
     {
       "brand": "Samsung",
+      "deviceName": "Samsung SCG38 Stock Firmware ROM (Flash File)",
+      "deviceUrl": "https://firmwarefile.com/samsung-scg38/",
+      "googleDriveUrl": "https://drive.google.com/file/d/1GUz-tlp2k64T2vAYYyN8E6Zbhp2PxBKq/view?usp=sharing",
+      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1GUz-tlp2k64T2vAYYyN8E6Zbhp2PxBKq&export=download&confirm=t",
+      "linkSource": "googledrive",
+      "fileSize": "17.43 GB",
+      "date": "2026-12-09",
+      "firmwareVersion": "",
+      "description": "Download the official Samsung SCG38 Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
+    },
+    {
+      "brand": "Samsung",
+      "deviceName": "Samsung SM-T387AA Stock Firmware ROM (Flash File)",
+      "deviceUrl": "https://firmwarefile.com/samsung-sm-t387aa/",
+      "googleDriveUrl": "https://drive.google.com/file/d/1nht1EWPFII_VznxWlrr1TzzBrDcU2v2l/view?usp=drive_link",
+      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1nht1EWPFII_VznxWlrr1TzzBrDcU2v2l&export=download&confirm=t",
+      "linkSource": "googledrive",
+      "fileSize": "2.59 GB",
+      "date": "2026-12-09",
+      "firmwareVersion": "",
+      "description": "Download the official Samsung SM-T387AA Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
+    },
+    {
+      "brand": "Samsung",
       "deviceName": "Samsung SM-A5760 Stock Firmware ROM (Flash File)",
       "deviceUrl": "https://firmwarefile.com/samsung-sm-a5760/",
       "googleDriveUrl": "https://drive.google.com/file/d/1ZzqToOM2c3CT0Z7dE-6cc-REzCkxw4yZ/view?usp=sharing",
@@ -541,30 +565,6 @@
       "date": "2026-08-25",
       "firmwareVersion": "",
       "description": "Download the official Samsung SM-R890 Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
-    },
-    {
-      "brand": "Samsung",
-      "deviceName": "Samsung SM-R880 Stock Firmware ROM (Flash File)",
-      "deviceUrl": "https://firmwarefile.com/samsung-sm-r880/",
-      "googleDriveUrl": "https://drive.google.com/file/d/11-U99WKZVrNgFUBt6FLsEL6raH68lAkx/view?usp=sharing",
-      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=11-U99WKZVrNgFUBt6FLsEL6raH68lAkx&export=download&confirm=t",
-      "linkSource": "googledrive",
-      "fileSize": "3 GB",
-      "date": "2026-08-25",
-      "firmwareVersion": "",
-      "description": "Download the official Samsung SM-R880 Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
-    },
-    {
-      "brand": "Samsung",
-      "deviceName": "Samsung SM-R925U Stock Firmware ROM (Flash File)",
-      "deviceUrl": "https://firmwarefile.com/samsung-sm-r925u/",
-      "googleDriveUrl": "https://drive.google.com/file/d/1_e862wlaZezEjLANTrBQBmSNvOYckCbE/view?usp=drive_link",
-      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1_e862wlaZezEjLANTrBQBmSNvOYckCbE&export=download&confirm=t",
-      "linkSource": "googledrive",
-      "fileSize": "3.3 GB",
-      "date": "2026-08-19",
-      "firmwareVersion": "",
-      "description": "Download the official Samsung SM-R925U Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
     }
   ]
 }
