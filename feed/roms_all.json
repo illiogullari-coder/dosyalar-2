@@ -5,6 +5,18 @@
     "files": [
       {
         "brand": "Samsung",
+        "deviceName": "Samsung SM-S9420 Stock Firmware ROM (Flash File)",
+        "deviceUrl": "https://firmwarefile.com/samsung-sm-s9420/",
+        "googleDriveUrl": "https://drive.google.com/file/d/1dFn5W48nZuYATWvsJT2tG_soeUaiOkOI/view?usp=sharing",
+        "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1dFn5W48nZuYATWvsJT2tG_soeUaiOkOI&export=download&confirm=t",
+        "linkSource": "googledrive",
+        "fileSize": "18.54 GB",
+        "date": "2026-12-11",
+        "firmwareVersion": "",
+        "description": "Download the official Samsung SM-S9420 Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
+      },
+      {
+        "brand": "Samsung",
         "deviceName": "Samsung SCG38 Stock Firmware ROM (Flash File)",
         "deviceUrl": "https://firmwarefile.com/samsung-scg38/",
         "googleDriveUrl": "https://drive.google.com/file/d/1GUz-tlp2k64T2vAYYyN8E6Zbhp2PxBKq/view?usp=sharing",
@@ -554,18 +566,6 @@
         "date": "2026-08-26",
         "firmwareVersion": "",
         "description": "Download the official Samsung SM-R860 Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
-      },
-      {
-        "brand": "Samsung",
-        "deviceName": "Samsung SM-R890 Stock Firmware ROM (Flash File)",
-        "deviceUrl": "https://firmwarefile.com/samsung-sm-r890/",
-        "googleDriveUrl": "https://drive.google.com/file/d/1NKmrPBGLuo7ymxT3yEDUutKs10Xt6l1t/view?usp=sharing",
-        "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1NKmrPBGLuo7ymxT3yEDUutKs10Xt6l1t&export=download&confirm=t",
-        "linkSource": "googledrive",
-        "fileSize": "3.01 GB",
-        "date": "2026-08-25",
-        "firmwareVersion": "",
-        "description": "Download the official Samsung SM-R890 Stock Firmware ROM (Flash File) for your Samsung Mobile. We also provide all other Samsung Stock Firmware for free."
       }
     ]
   },
@@ -7763,6 +7763,18 @@
     "files": [
       {
         "brand": "Meizu",
+        "deviceName": "Meizu Note 16 Stock Firmware ROM (Flash File)",
+        "deviceUrl": "https://firmwarefile.com/meizu-note-16/",
+        "googleDriveUrl": "https://drive.google.com/file/d/1iG96lzA8cad2R1RIrNgFrYSfKbmvK5Is/view?usp=sharing",
+        "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1iG96lzA8cad2R1RIrNgFrYSfKbmvK5Is&export=download&confirm=t",
+        "linkSource": "googledrive",
+        "fileSize": "5.89 GB",
+        "date": "2026-12-11",
+        "firmwareVersion": "12.0.1.0A",
+        "description": "Download the official Meizu Note 16 Stock Firmware ROM (Flash File) for your Meizu Mobile. We also provide all other Meizu Stock Firmware for free."
+      },
+      {
+        "brand": "Meizu",
         "deviceName": "Meizu Lucky 08 Stock Firmware ROM (Flash File)",
         "deviceUrl": "https://firmwarefile.com/meizu-lucky-08/",
         "googleDriveUrl": "https://drive.google.com/file/d/1q1on2wczwHhUyi_mqexmP2kQkRzvhZTL/view?usp=sharing",
@@ -8312,18 +8324,6 @@
         "date": "2022-02-20",
         "firmwareVersion": "7.2.2.0G",
         "description": "Download the official Meizu Note 9 M1923 Stock Firmware ROM (Flash File) for your Meizu Mobile. We also provide all other Meizu Stock Firmware."
-      },
-      {
-        "brand": "Meizu",
-        "deviceName": "Meizu X8 M852H Stock Firmware ROM (Flash File)",
-        "deviceUrl": "https://firmwarefile.com/meizu-x8-m852h/",
-        "googleDriveUrl": "https://drive.google.com/file/d/15ptBw4utNV7o4QsHTZNu-HYqm8TkjDno/view",
-        "directDownloadUrl": "https://drive.usercontent.google.com/download?id=15ptBw4utNV7o4QsHTZNu-HYqm8TkjDno&export=download&confirm=t",
-        "linkSource": "googledrive",
-        "fileSize": "2.12 GB",
-        "date": "2022-02-20",
-        "firmwareVersion": "7.1.7.0",
-        "description": "Download the official Meizu X8 M852H Stock Firmware ROM (Flash File) for your Meizu Mobile. We also provide all other Meizu Stock Firmware."
       }
     ]
   },

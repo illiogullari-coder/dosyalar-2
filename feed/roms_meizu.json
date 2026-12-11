@@ -4,6 +4,18 @@
   "files": [
     {
       "brand": "Meizu",
+      "deviceName": "Meizu Note 16 Stock Firmware ROM (Flash File)",
+      "deviceUrl": "https://firmwarefile.com/meizu-note-16/",
+      "googleDriveUrl": "https://drive.google.com/file/d/1iG96lzA8cad2R1RIrNgFrYSfKbmvK5Is/view?usp=sharing",
+      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=1iG96lzA8cad2R1RIrNgFrYSfKbmvK5Is&export=download&confirm=t",
+      "linkSource": "googledrive",
+      "fileSize": "5.89 GB",
+      "date": "2026-12-11",
+      "firmwareVersion": "12.0.1.0A",
+      "description": "Download the official Meizu Note 16 Stock Firmware ROM (Flash File) for your Meizu Mobile. We also provide all other Meizu Stock Firmware for free."
+    },
+    {
+      "brand": "Meizu",
       "deviceName": "Meizu Lucky 08 Stock Firmware ROM (Flash File)",
       "deviceUrl": "https://firmwarefile.com/meizu-lucky-08/",
       "googleDriveUrl": "https://drive.google.com/file/d/1q1on2wczwHhUyi_mqexmP2kQkRzvhZTL/view?usp=sharing",
@@ -553,18 +565,6 @@
       "date": "2022-02-20",
       "firmwareVersion": "7.2.2.0G",
       "description": "Download the official Meizu Note 9 M1923 Stock Firmware ROM (Flash File) for your Meizu Mobile. We also provide all other Meizu Stock Firmware."
-    },
-    {
-      "brand": "Meizu",
-      "deviceName": "Meizu X8 M852H Stock Firmware ROM (Flash File)",
-      "deviceUrl": "https://firmwarefile.com/meizu-x8-m852h/",
-      "googleDriveUrl": "https://drive.google.com/file/d/15ptBw4utNV7o4QsHTZNu-HYqm8TkjDno/view",
-      "directDownloadUrl": "https://drive.usercontent.google.com/download?id=15ptBw4utNV7o4QsHTZNu-HYqm8TkjDno&export=download&confirm=t",
-      "linkSource": "googledrive",
-      "fileSize": "2.12 GB",
-      "date": "2022-02-20",
-      "firmwareVersion": "7.1.7.0",
-      "description": "Download the official Meizu X8 M852H Stock Firmware ROM (Flash File) for your Meizu Mobile. We also provide all other Meizu Stock Firmware."
     }
   ]
 }
